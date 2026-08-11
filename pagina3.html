@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dados Pessoais e Profissionais</title>
+</head>
+
+<body>
+
+    <h1>Formulário</h1>
+
+    <form>
+
+        <h2>Dados pessoais</h2>
+
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome">
+        <br><br>
+
+        <label for="endereco">Endereço:</label>
+        <input type="text" id="endereco" name="endereco">
+        <br><br>
+
+        <label for="cidade">Cidade:</label>
+        <input type="text" id="cidade" name="cidade">
+        <br><br>
+
+        <label for="estado">Estado:</label>
+        <select id="estado" name="estado">
+            <option value="">Selecione</option>
+            <option value="SP">São Paulo</option>
+            <option value="RJ">Rio de Janeiro</option>
+            <option value="MG">Minas Gerais</option>
+            <option value="PR">Paraná</option>
+            <option value="SC">Santa Catarina</option>
+            <option value="RS">Rio Grande do Sul</option>
+            <option value="BA">Bahia</option>
+            <option value="PE">Pernambuco</option>
+            <option value="ES">Espírito Santo</option>
+        </select>
+
+        <br><br>
+
+        <h2>Dados profissionais</h2>
+
+        <label>Natureza do cargo:</label>
+        <br>
+
+        <input type="radio" id="cargo_tecnico" name="cargo" value="tecnico">
+        <label for="cargo_tecnico">Técnico</label>
+
+        <input type="radio" id="cargo_administrativo" name="cargo" value="administrativo">
+        <label for="cargo_administrativo">Administrativo</label>
+
+        <input type="radio" id="cargo_gerencia" name="cargo" value="gerencia">
+        <label for="cargo_gerencia">Gerência</label>
+
+        <br><br>
+
+        <label for="area">Área de interesse:</label>
+        <select id="area" name="area">
+            <option value="">Selecione</option>
+            <option value="informatica">Informática</option>
+            <option value="administracao">Administração</option>
+            <option value="financeiro">Financeiro</option>
+            <option value="marketing">Marketing</option>
+            <option value="rh">Recursos Humanos</option>
+        </select>
+
+        <br><br>
+
+        <label for="curriculo">Currículo:</label>
+        <br>
+        <textarea id="curriculo" name="curriculo"></textarea>
+
+        <br><br>
+
+        <input type="submit"></input>
+        <input type="reset"></input>
+        <br>
+        <a href="pagina2.html"><p>Voltar</p></a>
+
+    </form>
+
+</body>
+
+</html>
